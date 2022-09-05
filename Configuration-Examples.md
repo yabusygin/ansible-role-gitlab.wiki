@@ -248,7 +248,6 @@ Backup
 
 ```yaml
 gitlab_backup_upload_enable: yes
-gitlab_backup_upload_type: s3
 gitlab_backup_upload_s3_region: eu-west-1
 gitlab_backup_upload_s3_access_key_id: AKIAKIAKI
 gitlab_backup_upload_s3_secret_access_key: secret123
@@ -271,7 +270,6 @@ gitlab_rails['backup_upload_remote_directory'] = 'my.s3.bucket'
 
 ```yaml
 gitlab_backup_upload_enable: yes
-gitlab_backup_upload_type: s3
 gitlab_backup_upload_s3_endpoint: https://minio.test
 gitlab_backup_upload_s3_access_key_id: AKIAKIAKI
 gitlab_backup_upload_s3_secret_access_key: secret123
