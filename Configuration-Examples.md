@@ -77,7 +77,7 @@ The private key `path/to/gitlab.key.pem` and the certificate
 `path/to/gitlab.crt.pem` are copied to the container image as
 `/opt/gitlab/tls/https.key` and `/opt/gitlab/tls/https.crt` accordingly.
 
-#### Let's Encrypt Configuration ####
+### Let's Encrypt Configuration ###
 
 ```yaml
 gitlab_https_enable: yes
