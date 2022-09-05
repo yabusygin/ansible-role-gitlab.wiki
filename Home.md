@@ -1,4 +1,4 @@
 Ansible Role yabusygin.gitlab Wiki
 ==================================
 
-- [GitLab Configuration Examples](/Configuration-Examples)
+- [GitLab Configuration Examples](./Configuration-Examples)
